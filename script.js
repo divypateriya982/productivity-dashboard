@@ -451,3 +451,4 @@ function changeTheme() {
         }
     });
 }
+changeTheme();
