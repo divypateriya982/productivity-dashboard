@@ -1,0 +1,749 @@
+:root {
+    --pri: #f8f4e1;
+    /* primary color */
+    --sec: #381c0a;
+    /* secondary color */
+    --ter1: #feba17;
+    /* ternary-1 color */
+    --ter2: #74512d;
+    /* ternary-2 color */
+    --red: #c95c54;
+    --green: #6b8e23;
+    --blue: #0da9dd;
+    --grey: #94A3B8;
+    --black: black;
+    --originalRed: red;
+    --amber: #ffc927;
+    --darkBrown: #381c0a;
+    --softBeize: #e0dcc6;
+    --olive: #5a5a3c;
+    --white: #ffffff;
+    --gainsboro: gainsboro;
+    --goalsInputBack: #F9F9F9;
+    --goalsShadow: rgba(56, 28, 10, 0.1);
+    --goalsToggle: #b0d3c3;
+    --goalsListBg: #EFEBD8;
+    --goalsListBorder: #E2E2E2;
+}
+
+@font-face {
+    font-family: light;
+    src: url(./AeonikTRIAL-Light.otf);
+}
+
+@font-face {
+    font-family: normal;
+    src: url(./fonnts.com-Aeonik-Regular.ttf);
+}
+
+@font-face {
+    font-family: bold;
+    src: url(./fonnts.com-Aeonik-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+}
+
+#main {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--sec);
+    color: var(--pri);
+    padding-top: 58px;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    z-index: 9;
+    width: 100%;
+    padding: 0 30px;
+    padding-top: 15px;
+    margin-bottom: -5px;
+}
+nav .nav-in {
+    background-color: var(--ter2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+nav .nav-in h2 {
+    font-family: bold;
+    font-size: 1.7rem;
+}
+nav .nav-in .theme {
+    background-color: var(--ter1);
+    color: var(--sec);
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all ease 0.2s;
+}
+.theme:active {
+    transform: scale(0.97);
+}
+nav .nav-in .theme h3 {
+    font-size: 1rem;
+    font-family: bold;
+    pointer-events: none;
+}
+
+
+/* agar class bina space ke saath ho toh uss section ko target karo jiski class allElems hai, agar space ke sath ho toh section ke ander ke allElems ko target karo. */
+section.allElems {
+    /* section of main page */
+    width: 100%;
+    padding: 25px 30px;
+}
+.allElems .header {
+    width: 100%;
+    min-height: 280px;
+    background-image: url('https://images.unsplash.com/photo-1717361281385-c915cc0fe9cc?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    /* background-position: center; */
+    margin-bottom: 25px;
+    border-radius: 10px;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+.header .header1 h2 {
+    font-size: 2rem;
+    font-family: normal;
+    margin-bottom: -15px;
+}
+.header .header1 h1 {
+    font-size: 5rem;
+    font-family: bold;
+    margin-bottom: 40px;
+    margin-left: -5px;
+}
+.header .header1 h4 {
+    font-size: 2.5rem;
+    font-family: light;
+}
+.header .header2 h2 {
+    font-size: 4rem;
+    font-family: bold;
+    margin-bottom: -10px;
+}
+.header .header2 h4 {
+    font-size: 2.5rem;
+    font-family: light;
+    margin-bottom: 20px;
+}
+.header .header2 h3 {
+    font-size: 1.2rem;
+    font-family: light;
+    opacity: 0.9;
+}
+
+.allElems .allFeatures {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* cards */
+.elem {
+    /* flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 260px; */
+    flex: 1 1 260px;
+    /* uper teeno rules ka shorthand */
+    position: relative;
+    max-width: 370px;
+    min-height: 310px;
+    background-color: var(--ter1);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+    box-shadow: 0 5px 20px var(--ter2);
+    cursor: pointer;
+}
+.elem h2 {
+    font-family: light;
+    font-size: 1.5rem;
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+    z-index: 1;
+}
+.elem img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.elem:active {
+    transform: scale(0.96);
+}
+
+/* All cards full page properties */
+.fullElem {
+    width: 100%;
+    display: none;
+    font-family: normal;
+}
+.fullElem .back {
+    position: absolute;
+    padding: 10px 15px;
+    border-radius: 15px;
+    background-color: var(--originalRed);
+    color: var(--pri);
+    border: none;
+    font-size: 1.2rem;
+    top: 5%;
+    right: 2%;
+    cursor: pointer;
+    box-shadow: 1px 1px 2px 0 var(--black);
+    transition: all 0.2s ease;
+}
+.back:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 var(--black);
+}
+
+/* section of card-1 (To Do) */
+.todoList-fullPage {
+    padding: 30px;
+}
+.todoList-fullPage .todo-heading h2 {
+    font-size: 4rem;
+    font-family: normal;
+}
+.todoList-fullPage .todo-container {
+    width: 100%;
+    height: 75vh;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Todo container left-section .addTask*/
+.todoList-fullPage .todo-container .addTask {
+    width: 33%;
+    height: 100%;
+    background-color: var(--ter2);
+    color: var(--pri);
+    border-radius: 15px;
+}
+.todoList-fullPage .todo-container .addTask form {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.todoList-fullPage .todo-container .addTask form h3 {
+    font-size: 2.5rem;
+}
+.todoList-fullPage .todo-container .addTask form input {
+    padding: 15px 25px;
+    border-radius: 6px;
+    border: none;
+    font-size: 1.4rem;
+    outline: none;
+    background-color: var(--sec);
+    color: var(--pri);
+}
+.todoList-fullPage .todo-container .addTask form textarea {
+    padding: 15px 25px;
+    border-radius: 6px;
+    border: none;
+    font-size: 1.4rem;
+    outline: none;
+    background-color: var(--sec);
+    color: var(--pri);
+}
+.todoList-fullPage .todo-container .addTask form .mark-imp {
+    display: flex;
+    gap: 10px;
+}
+.mark-imp input {
+    scale: 1.2;
+    cursor: pointer;
+}
+.mark-imp label {
+    font-size: 1.1rem;
+    font-family: normal;
+    cursor: pointer;
+}
+.todoList-fullPage .todo-container .addTask form button {
+    font-family: bold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    background-color: var(--ter1);
+    color: var(--sec);
+    transition: transform ease 0.3s;
+}
+.todoList-fullPage .todo-container .addTask form button:active {
+    transform: scale(0.96);
+}
+
+/* Todo page right-section .allTask */
+.todoList-fullPage .todo-container .allTask {
+    width: 65%;
+    overflow-y: auto;
+    background-color: var(--ter2);
+    color: var(--pri);
+    border-radius: 15px;
+    padding: 20px 25px;
+    font-family: normal;
+}
+.todoList-fullPage .todo-container .allTask .task {
+    padding: 10px 15px;
+    padding-bottom: 0;
+    background-color: var(--pri);
+    color: var(--sec);
+    border-radius: 6px;
+    margin-bottom: 15px;
+    /* cursor: pointer; */
+}
+.todoList-fullPage .todo-container .allTask .task .notHidden-div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.todoList-fullPage .todo-container .allTask .task .notHidden-div h4 {
+    font-size: 1.6rem;
+}
+.todoList-fullPage .todo-container .allTask .task .notHidden-div h4 span {
+    background-color: var(--amber);
+    /* muted yellow / amber */
+    color: var(--darkBrown);
+    /* dark brown */
+    padding: 3px 5px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-left: 10px;
+}
+.task .notHidden-div h4 span.true {
+    opacity: 1;
+}
+.task .notHidden-div h4 span.false {
+    opacity: 0;
+}
+.todoList-fullPage .todo-container .allTask .task .notHidden-div .buttonsAndIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.todoList-fullPage .todo-container .allTask .task .notHidden-div .buttonsAndIcon .markButton {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    /* soft beige/olive */
+    background-color: var(--softBeize);
+    /* muted olive text */
+    color: var(--olive);
+}
+.todoList-fullPage .todo-container .allTask .task .notHidden-div .buttonsAndIcon .markButton.completed {
+    background-color: var(--green);
+    color: var(--white);
+}
+.todoList-fullPage .todo-container .allTask .task .notHidden-div .buttonsAndIcon .deleteButton {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    /* soft brick red */
+    background-color: var(--red);
+    color: var(--white);
+}
+.todoList-fullPage .todo-container .allTask .task .notHidden-div button:active {
+    transform: scale(0.95);
+}
+.todoList-fullPage .todo-container .allTask .task .notHidden-div .buttonsAndIcon i {
+    cursor: pointer;
+    font-size: 1.5rem;
+    font-weight: 500;
+    transition: transform 0.4s ease;
+}
+.task.open i {
+    transform: rotate(180deg);
+}
+.todoList-fullPage .todo-container .allTask .task .hidden-div {
+    margin-top: 10px;
+    height: 0px;
+    overflow: hidden;
+    transition: height 0.5s ease;
+    display: flex;
+    flex-direction: column;
+}
+.hidden-div h5 {
+    font-size: 1.2rem;
+    font-family: light;
+    padding-bottom: 10px;
+}
+
+/* Section of card-2 (Daily Planner) */
+.dailyPlanner-fullPage {
+    padding: 30px;
+}
+.dailyPlanner-fullPage .planner-heading h2 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+.dailyPlanner-fullPage .day-planner {
+    width: 100%;
+    height: 80vh;
+    background-color: var(--ter2);
+    border-radius: 10px;
+    padding: 30px;
+    overflow-y: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.dailyPlanner-fullPage .day-planner .day-planner-time {
+    width: 49%;
+    background-color: var(--sec);
+    padding: 0px 20px;
+    padding-top: 20px;
+    border-radius: 5px;
+    position: relative;
+    margin-bottom: 20px;
+}
+.day-planner-time p {
+    position: absolute;
+    top: 10%;
+    left: 2%;
+    font-size: 1rem;
+    color: var(--ter1);
+    font-family: light;
+}
+.day-planner-time input {
+    width: 100%;
+    background-color: var(--sec);
+    padding: 10px 40px;
+    font-size: 1.4rem;
+    border: none;
+    outline: none;
+    color: var(--pri);
+}
+
+/* Section of card-3 (Motivation) */
+.motivation-fullPage .motivation-container {
+    max-width: 700px;
+    min-width: 460px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.motivation-container::after {
+    content: '';
+    inset: 0;
+    position: absolute;
+    background-color: var(--ter1);
+    border-radius: 50px;
+    filter: blur(150px);
+    z-index: 1;
+}
+.motivation-wrapper {
+    width: 100%;
+    background-color: var(--sec);
+    height: fit-content;
+    border-radius: 40px;
+    padding: 20px;
+    position: relative;
+    z-index: 2;
+    border: 5px solid var(--pri);
+}
+.motivation-wrapper img {
+    position: absolute;
+    top: -2%;
+    right: 4%;
+    transform: scale(0.7);
+    opacity: 0.8;
+}
+.motivation-1 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.motivation-1 h2 {
+    font-family: normal;
+    background-color: var(--pri);
+    color: var(--sec);
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 2rem;
+}
+.motivation-2 {
+    padding: 20px 25px;
+    padding-bottom: 10px;
+}
+.motivation-2 h1 {
+    font-family: bold;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    opacity: 0.8;
+}
+.motivation-3 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.motivation-3 h2 {
+    font-family: normal;
+    color: var(--ter1);
+    padding: 0 10px;
+    font-size: 1.5rem;
+    opacity: 0.9;
+}
+
+/* Section of card-4 (Pomodomo-Timer) */
+.pomodomoTimer-fullPage {
+    min-height: 100vh;
+}
+.pomo-heading {
+    padding: 25px 30px;
+}
+.pomo-heading h2 {
+    font-size: 3rem;
+}
+.pomo-timer {
+    margin-top: 50px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.pomo-timer h3 {
+    font-family: bold;
+    font-size: 1.5rem;
+    background-color: var(--green);
+    /* background-color: var(--blue); */
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+.pomo-time h1 {
+    font-family: bold;
+    font-size: 8rem;
+    margin-bottom: 10px;
+}
+.pomo-buttons {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-shrink: 1;
+}
+.pomo-timer .pomo-buttons button {
+    font-family: bold;
+    padding: 10px 30px;
+    border-radius: 5px;
+    font-size: 1.6rem;
+    margin-right: 10px;
+    background-color: var(--ter2);
+    color: var(--pri);
+    cursor: pointer;
+    border: none;
+    box-shadow: 6px 6px 0 var(--black);
+    transition: box-shadow 0.2s ease;
+}
+.pomo-timer .pomo-buttons button:active {
+    box-shadow: 0 0 0 var(--black);
+}
+
+/* Section of card-5 (Daily Goals) */
+.dailyGoals-fullPage {
+    width: 100%
+}
+/* iss card-5 section mein 2 class hai ek 'fullElem' aur 'dailyGoals-fullPage' toh fullElem use ki hai common properties ke liye aur dailyGoals-fullPage specific properties dene ke liye, isliye fullElem override nhi ho rha. Issliye dailyGoals-fullPage ka child ya center-div ka parent bana liya. */
+.dailyGoals-fullPage .main-container {
+    width: 100%;
+    min-height: 100vh;
+    /* background-color: #beb58b; */
+    background-color: var(--ter2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main-container .center-div {
+    width: 90%;
+    /* .main-container mein padding dene per width-90% nhi deni padti, jisse mobile screen per agal-bgal thoda space rhe. */
+    max-width: 450px;
+    min-height: 70vh;
+    height: auto;
+    background-color: var(--gainsboro);
+    border-radius: 10px;
+    padding: 30px 25px;
+    box-shadow: 5px 20px 40px 0px var(--goalsShadow);
+}
+.center-div .center-heading h1 {
+    color: var(--sec);
+    font-size: 2rem;
+    font-family: bold;
+}
+.center-div .center-heading h4 {
+    margin-top: 2px;
+    color: var(--grey);
+    font-family: light;
+    font-size: 0.9rem;
+}
+.center-div .addGoals {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+.addGoals input {
+    width: 80%;
+    padding: 10px 15px;
+    font-size: 1rem;
+    background-color: var(--goalsInputBack);
+    border-radius: 10px;
+    border: 2px solid var(--grey);
+    outline: none;
+}
+.addGoals button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    background-color: var(--ter2);
+    color: var(--pri);
+    border: none;
+    box-shadow: 1px 1px 0px 0px var(--black);
+    transition: box-shadow 0.3s ease;
+    cursor: pointer;
+}
+button:active {
+    box-shadow: 0 0 0 0 var(--black);
+}
+.center-div .goalsList {
+    margin: 25px 0;
+}
+.goalsList h2 {
+    color: var(--ter2);
+    font-family: normal;
+    font-size: 1.3rem;
+}
+.goalsList .allList {
+    width: 100%;
+    height: 30vh;
+    overflow-y: auto;
+    margin-top: 10px;
+    background-color: var(--goalsInputBack);
+    border: 1px solid var(--grey);
+    border-radius: 10px;
+    padding: 2px 1px;
+    position: relative;
+}
+.goalsList .allList .noTask {
+    font-family: normal;
+    position: absolute;
+    color: var(--sec);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.goalsList .allList .list {
+    padding: 12px 15px;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--goalsListBg);
+    border: 1px solid var(--goalsListBorder);
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.goalsList .allList .list.completed {
+    /* toggle */
+    background-color: var(--goalsToggle);
+}
+.goalsList .allList .list label {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+.goalsList .allList .list label input[type="checkbox"] {
+    accent-color: var(--red);
+    scale: 1.3;
+}
+.goalsList .allList .list label h5 {
+    font-family: bold;
+    color: var(--sec);
+    font-size: 1rem;
+    text-transform: capitalize;
+}
+.goalsList .allList .list.completed h5 {
+    /* toggle */
+    color: var(--ter2);
+    text-decoration: line-through;
+}
+.goalsList .allList .list .list-icons {
+    display: flex;
+    gap: 20px;
+}
+.goalsList .allList .list .list-icons i {
+    color: var(--grey);
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.list-icons i:active {
+    transform: scale(0.9);
+}
+.goalsList .allList .list.completed .list-icons i{
+    /* toggle */
+    color: var(--ter2);
+}
+.center-div .progress .progress-items {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.progress .progress-items h2 {
+    color: var(--sec);
+    font-family: normal;
+    font-size: 1.3rem;
+}
+.progress .progress-items .percent-div {
+    display: flex;
+    gap: 5px;
+}
+.progress .progress-items .percent-div p {
+    color: var(--sec);
+    font-family: bold;
+    font-size: 1rem;
+}
+.progress .loader-box {
+    width: 100%;
+    height: 12px;
+    background-color: var(--ter2);
+    border-radius: 10px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+.progress .loader-box .loader {
+    /* width: 0%; */
+    height: 100%;
+    background-color: var(--ter1);
+}

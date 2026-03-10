@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="shortcut icon" href="./apple-touch-icon.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="main">
+        <nav>
+            <div class="nav-in">
+                <h2>Productivity Dashboard</h2>
+                <div class="theme">
+                    <h3>Change Theme</h3>
+                </div>
+            </div>
+        </nav>
+        <section class="allElems">
+            <div class="header">
+                <div class="header1">
+                    <h2><!-- Data rendering here --></h2>
+                    <h1><!-- Data rendering here --></h1>
+                    <h4><!-- Data rendering here --></h4>
+                </div>
+                <div class="header2">
+                    <h2><!-- Data rendering here --></h2>
+                    <h4><!-- Data rendering here --></h4>
+                    <h3 class="humidity"><!-- Data rendering here --></h3>
+                    <h3 class="uv"><!-- Data rendering here --></h3>
+                    <h3 class="wind"><!-- Data rendering here --></h3>
+                </div>
+            </div>
+            <div class="allFeatures">
+                <div class="todo elem">
+                    <h2>To Do List</h2>
+                    <img src="https://plus.unsplash.com/premium_photo-1666739087569-eec71efac750?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8M2QlMjBiZ3xlbnwwfHwwfHx8MA%3D%3D"
+                        alt="">
+                </div>
+                <div class="plan elem">
+                    <h2>Daily Planner</h2>
+                    <img src="https://images.unsplash.com/photo-1676902684125-c3c7bca3c70d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTM1fHwzZCUyMGJnfGVufDB8fDB8fHww"
+                        alt="">
+                </div>
+                <div class="moti elem">
+                    <h2>Motivation</h2>
+                    <img src="https://images.unsplash.com/photo-1652614347707-df3983ab3ed7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTUxfHwzZCUyMGJnfGVufDB8fDB8fHww"
+                        alt="">
+                </div>
+                <div class="pomo elem">
+                    <h2>Pomodoro Timer</h2>
+                    <img src="https://images.unsplash.com/photo-1696302813771-e6493e658b92?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="">
+                </div>
+                <div class="goals elem">
+                    <h2>Daily Goals</h2>
+                    <img src="https://images.unsplash.com/photo-1678875947521-91356abd883d?q=80&w=1990&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="fullElem todoList-fullPage">
+            <button class="back">Close</button>
+            <div class="todo-heading">
+                <h2>Your Personalised Task List</h2>
+            </div>
+            <div class="todo-container">
+                <div class="addTask">
+                    <form>
+                        <h3>Add Tasks</h3>
+                        <input type="text" placeholder="Enter Tasks">
+                        <textarea placeholder="Enter Details" name="" id="" rows="8"></textarea>
+                        <div class="mark-imp">
+                            <input type="checkbox" id="toCheck">
+                            <label for="toCheck">Mark as Important!</label>
+                        </div>
+                        <button>Add Task</button>
+                    </form>
+                </div>
+                <div class="allTask"><!-- Data rendering here --></div>
+            </div>
+        </section>
+        <section class="fullElem dailyPlanner-fullPage">
+            <button class="back">Close</button>
+            <div class="planner-heading">
+                <h2>Plan your Day to be more Productive</h2>
+            </div>
+            <div class="day-planner"><!-- Data rendering here --></div>
+        </section>
+        <section class="fullElem motivation-fullPage">
+            <button class="back">Close</button>
+            <div class="motivation-container">
+                <div class="motivation-wrapper">
+                    <img src="./icons8-quote-ios-17-filled/icons8-quote-100.png" alt="">
+                    <div class="motivation-1">
+                        <h2>Quote of the day</h2>
+                    </div>
+                    <div class="motivation-2">
+                        <h1><!-- Data rendering here --></h1>
+                    </div>
+                    <div class="motivation-3">
+                        <h2><!-- Data rendering here --></h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="fullElem pomodomoTimer-fullPage">
+            <button class="back">Close</button>
+            <div class="pomo-heading">
+                <h2>Study with me!</h2>
+            </div>
+            <div class="pomo-timer">
+                <h3 class="timer-heading">Work Session</h3>
+                <div class="pomo-time">
+                    <h1><!-- Data rendering here --> </h1>
+                </div>
+                <div class="pomo-buttons">
+                    <button class="start-timer">Start</button>
+                    <button class="pause-timer">Pause</button>
+                    <button class="reset-timer">Reset</button>
+                </div>
+            </div>
+        </section>
+        <section class="fullElem dailyGoals-fullPage">
+            <button class="back">Close</button>
+            <div class="main-container">
+                <div class="center-div">
+                    <div class="center-heading">
+                        <h1>Daily Goals</h1>
+                        <h4>Friday, January 30, 2026</h4>
+                    </div>
+                    <form class="addGoals">
+                        <input type="text" placeholder="Add a new goal...">
+                        <button>Add</button>
+                    </form>
+                    <div class="goalsList">
+                        <h2>Goals List</h2>
+                        <div class="allList">
+                            <!-- Data rendering here -->
+                        </div>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-items">
+                            <h2>Progress</h2>
+                            <div class="percent-div">
+                                <p class="progress-percent"> <!-- Data rendering here --> </p>
+                                <p>Done</p>
+                            </div>
+                        </div>
+                        <div class="loader-box">
+                            <div class="loader"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
