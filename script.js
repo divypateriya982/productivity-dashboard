@@ -377,7 +377,7 @@ function weatherFunctionality() {
     let header1Location = document.querySelector('.header1 h4');
 
     async function weatherApiCall() {
-        let response = await fetch(`http://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}`);
+        let response = await fetch(`https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}`);
         let data = await response.json();
         console.log(data);
 
