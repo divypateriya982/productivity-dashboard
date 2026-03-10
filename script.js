@@ -377,7 +377,7 @@ function weatherFunctionality() {
     let header1Location = document.querySelector('.header1 h4');
 
     async function weatherApiCall() {
-        let response = await fetch(`http://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}`);
+        let response = await fetch(`https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}`);
         let data = await response.json();
         console.log(data);
 
@@ -402,7 +402,7 @@ function weatherFunctionality() {
         let year = date.getFullYear();
 
         const totalDaysOfWeek = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-        let dayOfWeek = totalDaysOfWeek[date.getDay()]
+        let dayOfWeek = totalDaysOfWeek[date.getDay()];
         let hours = date.getHours();
         let minutes = date.getMinutes();
         let seconds = date.getSeconds();
