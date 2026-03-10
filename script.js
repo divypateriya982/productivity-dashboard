@@ -377,7 +377,7 @@ function weatherFunctionality() {
     let header1Location = document.querySelector('.header1 h4');
 
     async function weatherApiCall() {
-        let response = await fetch(`https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}`);
+        let response = await fetch(`http://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}`);
         let data = await response.json();
         console.log(data);
 
@@ -436,10 +436,10 @@ function changeTheme() {
             flag = 1;
         }
         else if (flag == 1) {
-            rootElement.style.setProperty('--pri', '#BDE8F5');
-            rootElement.style.setProperty('--ter2', '#0F2854');
-            rootElement.style.setProperty('--ter1', '#4988C4');
-            rootElement.style.setProperty('--sec', '#1C4D8D');
+            rootElement.style.setProperty('--sec', '#850E35');
+            rootElement.style.setProperty('--ter1', '#FFC4C4');
+            rootElement.style.setProperty('--ter2', '#EE6983');
+            rootElement.style.setProperty('--pri', '#FCF5EE');
             flag = 2;
         }
         else {
