@@ -366,7 +366,6 @@ function dailyGoals() {
 dailyGoals();
 
 function weatherFunctionality() {
-
     let apiKey = 'c9f40b3266a9496a81b65903250310';
     let city = 'Jhansi';
     let header2Temp = document.querySelector('.header2 h2');
@@ -379,7 +378,6 @@ function weatherFunctionality() {
     async function weatherApiCall() {
         let response = await fetch(`https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}`);
         let data = await response.json();
-        console.log(data);
 
         header2Temp.innerHTML = `${data.current.temp_c}°C`;
         header2Condition.innerHTML = `${data.current.condition.text}`;
@@ -414,6 +412,10 @@ function weatherFunctionality() {
         else {
             header1Time.innerHTML = `${dayOfWeek}, ${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')} AM`;
         }
+
+        // Daily Goals Day and Date
+        let dailyGoalsDate = document.querySelector('.dailyGoalsDate');
+        dailyGoalsDate.innerHTML = `${dayOfWeek}, ${month} ${tarik}, ${year}`;
     }
     timeDate();
 
